@@ -1,0 +1,29 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap");
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    background: #f7f7fa;
+  }
+
+  button,
+  a {
+    cursor: pointer;
+  }
+}
+
+.qr-pattern {
+  background:
+    linear-gradient(90deg, #181725 10px, transparent 10px) 0 0 / 22px 22px,
+    linear-gradient(#181725 10px, transparent 10px) 0 0 / 22px 22px,
+    linear-gradient(90deg, transparent 11px, #181725 11px 17px, transparent 17px) 0 0 / 22px 22px,
+    linear-gradient(transparent 11px, #181725 11px 17px, transparent 17px) 0 0 / 22px 22px,
+    #fff;
+}
